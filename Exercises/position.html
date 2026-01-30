@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Position Practise</title>
+        <style>
+            .Header{
+                background-color: rgb(201, 15, 15);
+                position: fixed;
+                top:0;
+                left: 0;
+                right: 0;
+                height: 50px;
+                z-index: 100;
+            }
+            .Sidebar{
+                background-color: rgb(183, 183, 25);
+                position: fixed;
+                top: 51px;
+                bottom:0;
+                left: 0;
+                width: 100px;
+            }
+            .b1{
+                padding-top: 55px;
+                padding-left: 102px;
+                height: 30000px;
+            }
+            .div{
+                background-color: lightblue;
+                height: 200px;
+                width: 200px;
+            }
+            .div-2{
+                background-color: lightcoral;
+                height: 200px;
+                width: 200px;
+                position: relative;
+            }
+            .div-3{
+                position:absolute;
+                background-color: black;
+                color:white;
+                bottom:10px;
+                right:10px;
+            }
+        </style>
+    </head>
+    <body class="b1">
+        <div class="Header">Header</div>
+        <div class="Sidebar">
+            Sidebar
+            
+            
+        </div>
+        
+        
+        
+        
+        
+       
+            
+        
+        <div class="div">
+            div-1
+        </div>
+        <div class="div-2">
+            div-2
+            <div class="div-3">
+                5:00
+            </div>
+        </div>
+        
+    </body>
+        
+    
+</html>
